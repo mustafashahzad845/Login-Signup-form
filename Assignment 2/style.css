@@ -1,0 +1,236 @@
+*{
+
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+
+}
+
+html{
+
+    background-image: url(./image.png);
+
+  /* background-image: url(./image.png); 
+ 
+     background-image: url(data:image/jpeg;base64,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);  */
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center center;
+height: 100%;
+   
+
+}
+
+.Login-heading{
+
+    text-align: center;
+    margin: 30px 0px;
+    font-size: 40px;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.fieldset{
+
+    width: 50%;
+    margin: 50px auto;
+    padding-top:40px ;
+    padding-bottom: 40px;
+    padding-right: 20px;
+    padding-left: 20px;
+    border-radius: 15px;
+     box-shadow: rgba(162, 159, 159, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    
+     background-color: white;
+    
+}
+
+.legend{
+
+    margin: 0px auto;
+}
+
+.color-button{
+
+    /* margin: 0px 0px; */
+    /* text-align: center; */
+    width: 140px;
+    height: 35px;
+    border-radius: 8px;
+    font-size: 18px;
+    background-color: #0542f7;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+
+}
+
+.tabs{
+
+    /* display: flexbox; */
+    background-color: white;
+text-align: center;
+cursor: pointer;
+margin: 0px auto 50px;
+ background-color: rgb(240, 237, 237);
+width: fit-content;
+border-radius: 8px;
+}
+
+.no-color-button{
+
+       width: 140px;
+    height: 35px;
+    border-radius: 8px;
+    font-size: 18px;
+     color: #000000;
+    text-transform: uppercase;
+    font-weight: bold;
+    background-color: rgba(240, 240, 240, 0.863);
+    border: white;
+    cursor: pointer;
+
+
+}
+
+.tabs a{
+
+    text-decoration: none;
+    
+}
+
+.a-white{
+
+    color: white ;
+}
+
+.a-black{
+
+    color: #000000;
+}
+
+.inputfields input{
+
+    display: block;
+    width: 60%;
+    margin: 20px;
+    padding: 15px;
+    font-size: 18px;
+    outline: none;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+
+.Forgot{
+
+    font-size: 20px;
+    margin: 0px 20px;
+    color: #2c59e2;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.last-button{
+
+    display: block;
+    margin: 30px auto;
+    width: 200px;
+    height: 35px;
+    background-color: #0542f7;
+    border-radius: 12px;
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    cursor: pointer;
+
+}
+
+.last-button a{
+    text-decoration: none;
+    color: white;
+}
+
+.Create a{
+
+    text-decoration: none;
+    text-align: center;
+    /* margin-left: 0px auto; */
+    color: #2c59e2;
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.Create{
+
+      text-align: center;
+}
+
+/* Signup file properties */
+
+.signup-color-button{
+
+    width: 140px;
+    height: 35px;
+    background-color: #0542f7;
+    color: white;
+     border-radius: 8px;
+    font-size: 18px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.a-signup-color-button{
+
+    text-decoration: none;
+    color: white;
+}
+
+.signup-without-color-button{
+
+    width: 140px;
+    height: 35px;
+    border-radius: 8px;
+    font-size: 18px;
+    text-transform: uppercase;
+    font-weight: bold;
+cursor: pointer;
+border: none;
+}
+
+.a-signup-without-color-button{
+
+    text-decoration: none;
+    color: #000000;
+}
+
+.category{
+
+    width: 40%;
+    height: 35px;
+    font-size: 17px;
+    margin: 20px 20px;
+    border-radius: 15px;
+    background-color:white ;
+    outline: none;
+  opacity: 0.9;
+}
+
+.fieldset2{
+    width: 50%;
+    margin: 30px auto;
+    padding-top:40px ;
+    padding-bottom: 40px;
+    padding-right: 20px;
+    padding-left: 20px;
+    border-radius: 15px;
+     box-shadow: rgba(162, 159, 159, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    
+     background-color: white;
+
+     }
